@@ -1,0 +1,8 @@
+# Game and mod binaries
+*.exe
+*.dll
+
+# Backup, log, and debug symbol files
+*.bak
+*.log
+*.pdb
